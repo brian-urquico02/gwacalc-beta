@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>GWA Calculator Beta v1.0.0</title>
+        <style>
+            h1.ss, h2.ss {
+                text-align: center;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: #ffffff;
+                transition: color 1.6s ease-in-out;
+                -webkit-transition: color 1.6s ease-in-out;
+                text-shadow: 1px 1px 2px #000;
+                font-size: 40px;
+            }
+
+            fieldset#mainfield{
+                margin: auto;
+                width: fit-content;
+                padding: 20px;
+                border: 2px solid #007bff;
+                border-radius: 10px;
+                background-color: #fae7e754;
+                box-shadow: 0 3px 8px rgb(248, 1, 1);
+            }
+
+            fieldset {
+                width: fit-content;
+                border-radius: 12px;
+                margin-left: 0px;
+            }
+
+            div.su {
+                border: 2px solid blue;
+                border-radius: 6px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 15px;
+                color: #000000;
+                margin: auto;
+                margin-bottom: 50px;
+                width: 600px;
+                padding: 10px;
+                background-color: #fffb0ae3;
+                box-shadow: 0 3px 8px rgb(248, 1, 1);
+            }
+
+            ul {
+                text-align: left;
+            }
+            body {
+                background-color: #00000079;
+            }
+            .f1 {
+                display: grid;
+                margin-left: 420px;
+                width: 300px;
+                padding: 20px;
+                border: 2px solid #007bff;
+                border-radius: 10px;
+                background-color: #f9f9f9;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+
+            h2.st {
+                text-align: center;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: #333333;
+                font-size: 16px;
+            }
+
+            .f2 {
+                display: grid;
+                margin-top: -1053px;
+                margin-right: 100px;
+                width: 300px;
+                padding: 20px;
+                border: 2px solid #28a745;
+                border-radius: 10px;
+                background-color: #f9f9f9;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+
+            input {
+                margin: 10px 0;
+                padding: 8px;
+                width: 100%;
+                box-sizing: border-box;
+                border: 2px solid #ea2973;
+                border-radius: 5px;
+            }
+
+            label, legend {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 14px;
+                color: #333333;
+            }
+            
+            .f3 {
+                display: grid;
+                margin-left: 200px;
+                margin-top: 20px;
+                width: 300px;
+                padding: 20px;
+                border: 2px solid #ffc107;
+                border-radius: 10px;
+                background-color: #f9f9f9;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+
+            h6 {
+                text-align: center;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: #ffffff;
+                font-size: 14px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1 id="ss" class="ss">GWA Calculator</h1>
+        <h2 id="ss" class="ss" style="font-size: 20px;">Beta Version 1.0.0 </h2>
+        <div class="su">
+            How to use the GWA Calculator:
+            <ul>
+                <li>Input your grades and corresponding units in the provided fields.</li>
+                <li>Click the "Calculate GWA" button to compute your General Weighted Average.</li>
+                <li>Your GWA will be displayed below the button.</li>
+            </ul>
+
+            Notes:
+            <ul>
+                <li>Ensure that all grades are entered on a scale of 1.0 to 5.0, where 1.0 is the highest grade and 5.0 is failing.</li>
+                <li>Units should be positive integers representing the credit units for each subject.</li>
+                <li>If any field is left blank, it will be excluded from the GWA calculation and it won't continue until you replace the value of the field.</li>
+                <li>This software only works well using desktop or computer</li>
+            </ul>
+
+            Future Updates:
+            <ul>
+                <li>Enhanced user interface design</li>
+                <li>Mobile device compatibility</li>
+            </ul>
+
+            Thanks for using the GWA Calculator! - KBU
+        </div>
+        <fieldset id="mainfield">
+            <fieldset class="f1">
+                <legend>Grades</legend>
+                <label for="grade1">Enter your 1st grade:</label><br />
+                <input type="number" id="grade1" name="grade1" placeholder="e.g., 1.0" /><br/>
+                <label for="grade2">Enter your 2nd grade:</label><br />
+                <input type="number" id="grade2" name="grade2" placeholder="e.g., 1.5" /><br/>
+                <label for="grade3">Enter your 3rd grade:</label><br />
+                <input type="number" id="grade3" name="grade3" placeholder="e.g., 2.0" /><br/>
+                <label for="grade4">Enter your 4th grade:</label><br />
+                <input type="number" id="grade4" name="grade4" placeholder="e.g., 2.5" /><br/>
+                <label for="grade5">Enter your 5th grade:</label><br />
+                <input type="number" id="grade5" name="grade5" placeholder="e.g., 3.0" /><br/>
+                <label for="grade6">Enter your 6th grade:</label><br/>
+                <input type="number" id="grade6" name="grade6" placeholder="e.g., 3.5" /><br/>
+                <label for="grade7">Enter your 7th grade:</label><br/>
+                <input type="number" id="grade7" name="grade7" placeholder="e.g., 4.0" /><br/>
+                <label for="grade8">Enter your 8th grade:</label><br/>  
+                <input type="number" id="grade8" name="grade8" placeholder="e.g., 4.5" /><br/>
+                <label for="grade9">Enter your 9th grade:</label><br/>
+                <input type="number" id="grade9" name="grade9" placeholder="e.g., 5.0" /><br/>
+            </fieldset>
+
+            <fieldset class="f2">
+                <legend>Units</legend>
+                <label for="units1">Enter your 1st units:</label><br/>
+                <input type="number" id="units1" name="units1"/><br/>
+                <label for="units2">Enter your 2nd units:</label><br/> 
+                <input type="number" id="units2" name="units2"/><br/>
+                <label for="units3">Enter your 3rd units:</label><br/>
+                <input type="number" id="units3" name="units3"/><br/>
+                <label for="units4">Enter your 4th units:</label><br/>
+                <input type="number" id="units4" name="units4"/><br/>
+                <label for="units5">Enter your 5th units:</label><br/>
+                <input type="number" id="units5" name="units5"/><br/>
+                <label for="units6">Enter your 6th units:</label><br/>
+                <input type="number" id="units6" name="units6"/><br/>
+                <label for="units7">Enter your 7th units:</label><br/>
+                <input type="number" id="units7" name="units7"/><br/>
+                <label for="units8">Enter your 8th units:</label><br/>
+                <input type="number" id="units8" name="units8"/><br/>
+                <label for="units9">Enter your 9th units:</label><br/>
+                <input type="number" id="units9" name="units9"/><br/>
+            </fieldset>
+
+            <fieldset class="f3">
+                <input type="button" value="Calculate GWA" id="calculateBtn" />
+                <h2 class="st" style="display: block; border: 1px solid black; padding: 30px; font-size: 15px; border-radius: 8px;"> 
+                <div><span style="margin: auto; padding: auto;"id="result">Your GWA will be displayed here.</span></div></h2>
+            </fieldset>
+        </fieldset>
+
+        <h6>Copyright © 2026 N/A Software, <div>All rights reserved</div> a Kevin Brian Urquico project</h6>
+        <script>
+                const rainbow_mafia = ["#ff0000", "#ffa500", "#ffff00", "#008000", "#4b0082", "#0000ff", "#ee82ee"];
+                let ci = 0
+                function cc() {
+                    const iii = document.getElementById("ss");
+                    iii.style.color = rainbow_mafia[ci];
+                ci = (ci + 1) % rainbow_mafia.length;
+                 } const intrr = setInterval(cc, 1600);
+
+            document.getElementById('calculateBtn').addEventListener('click', function() {
+                if ((grade1.value === "" && grade2.value === "" && grade3.value === "" &&
+                    grade4.value === "" && grade5.value === "" && grade6.value === "" &&
+                    grade7.value === "" && grade8.value === "" && grade9.value === "") || units1.value === "" && units2.value === "" &&
+                    units3.value === "" && units4.value === "" && units5.value === "" && units6.value === "" &&
+                    units7.value === "" && units8.value === "" && units9.value === "") {
+                    alert("Please enter at least one grade to calculate GWA.");
+                    return;
+
+                } else if (((grade1.value || grade2.value || grade3.value || grade4.value || grade5.value || grade6.value ||
+                    grade7.value || grade8.value || grade9.value) > 5) || ((units1.value || units2.value || units3.value || units4.value 
+                    || units5.value || units6.value || units7.value || units8.value || units9.value) < 1) || ((units1.value || units2.value || units3.value || units4.value 
+                    || units5.value || units6.value || units7.value || units8.value || units9.value) > 5)) {
+                    alert("Please enter valid grades and units."); {
+                    return;
+                    }
+                    
+                } else {
+                    let totalWeightedGrades = 0;
+                    let totalUnits = 0;
+
+                    const allgrade = [grade1, grade2, grade3, grade4, grade5, grade6, grade7, grade8, grade9];
+                    const allunits = [units1, units2, units3, units4, units5, units6, units7, units8, units9];
+
+                    for (let i = 0; i < allgrade.length; i++) {
+                        const gradeValue = parseFloat((allgrade[i]).value);
+                        const unitValue = parseFloat((allunits[i]).value);
+
+                        if (!isNaN(gradeValue) && !isNaN(unitValue)) {
+                            totalWeightedGrades += gradeValue * unitValue;
+                            totalUnits += unitValue;
+                        }
+                    }
+                    const gwa = totalUnits ? (totalWeightedGrades / totalUnits).toFixed(4) : 0;
+                    document.getElementById('result').innerText = `Your GWA is: ${gwa}`;
+
+            }
+            });
+
+            
+        </script>
+    </body>
+</html>
