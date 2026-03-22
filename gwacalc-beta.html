@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+         <title>GWA Calculator Beta v1.0.0</title>
+         <style>
+             h1 {
+                   text-align: center;
+                   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                   color: #ffffff;
+                   transition: color 1.6s ease-in-out;
+                   -webkit-transition: color 1.6s ease-in-out;
+                   text-shadow: 1px 1px 2px #000;
+                   font-size: 40px;
+             }
+
+             .eh {
+                 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                 font-size: 14px;
+                 color: #333333;
+                 text-align: center;
+             }
+
+             input {
+                    margin: 10px 0;
+                    padding: 8px;
+                    width: 100%;
+                    box-sizing: border-box;
+                    border: 2px solid #007bff;
+                    border-radius: 5px;
+             }
+             
+             label {
+                 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                 font-size: 14px;
+                 color: #333333;
+             }
+             body {
+                background-color: #00000079;
+             }
+
+             fieldset {
+                 margin: auto;
+                 width: 300px;
+                 padding: 20px;
+                 border: 2px solid #007bff;
+                 border-radius: 10px;
+                 background-color: #f9f9f9;
+                 box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+             }
+
+             legend {
+                 font-weight: bold;
+                 font-size: 1.2em;
+                 text-align: center;
+                 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+             }
+         </style>
+    </head>
+
+    <body>
+        <!-- layout -->
+        <h1 id="eee">GWA Calculator Beta v1.0.0</h1>
+        <fieldset>
+            <legend>Login</legend>
+            <form>
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required />
+                <br/>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required />
+                <br/>
+                <input type="submit" value="Login" id="submit" />
+            </form>
+            <p class="eh">This is a beta version of the GWA Calculator. Please report any bugs or 
+                issues to the developer.</p>
+
+            <p class="eh">Default username: admin, password: 12345</p>
+        </fieldset>
+
+
+
+        <!-- scripts -->
+        <script>
+            document.getElementById("submit").addEventListener("click", function() {
+                const username = document.getElementById("username").value;
+                const password = document.getElementById("password").value;
+
+                console.log("Attempting login by username:", username);
+                if (username == "admin" && password == "12345") {
+                    window.location.href = "gwacalc-main.html";
+                    alert("Login successful!");
+                } else {
+                    alert("Invalid username or password.");
+                }
+                
+                
+            });
+
+
+            const rainbow_mafia = ["red", "orange", "yellow", "green", "indigo", "blue", "violet"];
+            let ci = 0
+
+            function changeColor() {
+                const iii = document.getElementById("eee");
+                iii.style.color = rainbow_mafia[ci];
+                ci = (ci + 1) % rainbow_mafia.length;
+            } const intrr = setInterval(changeColor, 1600);
+        </script>
+    </body>
+</html>
